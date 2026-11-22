@@ -1,0 +1,21 @@
+---
+title: Home
+---
+<h1>Welcome to My Portfolio</h1>
+
+<p>This website serves me as a digital portfolio of my work and reflections on my work.</p>
+
+<section>
+    <h2>Latest Posts</h2>
+
+<ul class="styled-list">
+    {% for post in site.posts %}
+    <a href="{{ post.url }}">
+        <li>
+            <h3>{{ post.title }}</h3>
+            {{ post.excerpt }}
+        </li>
+        </a>
+    {% endfor %}
+</ul>
+</section>

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<p>
+    <Strong>Written:</Strong> {{ page.written | date_to_string }}
+    - <Strong>Workshop:</Strong> {{ page.date | date_to_string }}
+    {% assign project = site.projects | where: 'short_name', page.project | first %}
+    {% if project %}
+    - <a href="{{ project.url }}">{{ project.name }}</a>
+    {% endif %}
+</p>
+
+{{ content }}

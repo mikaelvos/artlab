@@ -1,0 +1,16 @@
+---
+title: Projects
+---
+<h1>Projects</h1>
+<p>This is a list of projects hosted on this website. Again, primarily it's been built to host my HZ Explore reflections, but in addition some of my personal work made within the months of this course.</p>
+
+<ul class="styled-list">
+    {% for project in site.projects %}
+    <a href="{{ project.url }}">
+        <li>
+            <h2>{{ project.name }}</h2>
+            <p><strong>{{ project.excerpt }}</strong></p>
+        </li>
+    </a>
+    {% endfor %}
+</ul>
