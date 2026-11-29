@@ -25,6 +25,9 @@ jobs:
     - name: Build Jekyll 
       run: bundle exec jekyll build --future
 
+    - name: Create Sync State File
+      run: touch _site/.ftp-deploy-sync-state.json
+
     - name: Upload Site Artifact
       uses: actions/upload-artifact@v4
       with:
