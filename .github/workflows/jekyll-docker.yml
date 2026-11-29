@@ -31,3 +31,15 @@ jobs:
 
     - name: Build Jekyll 
       run: bundle exec jekyll build --future
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: git-ftp-deploy
+        uses: stackcci/git-ftp-deploy@1.0.0
+        with:
+          url: ${{ secrets.FTP_HOST }}
+          user: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_USER }}
