@@ -46,8 +46,8 @@ jobs:
       - name: git-ftp-deploy
         uses: dennisameling/ftp-upload-action@v2
         with:
-          url: ${{ secrets.FTP_HOST }}
-          user: ${{ secrets.FTP_USER }}
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_USER }}
           local_dir: _site/
           server_dir: ./
