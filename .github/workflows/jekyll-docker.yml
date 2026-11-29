@@ -25,17 +25,23 @@ jobs:
     - name: Build Jekyll 
       run: bundle exec jekyll build --future
 
+    - name: Upload Site Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: github-pages
+        path: _site/
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
 
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Download Build Artifact / Re-build or use site
-        run: bundle exec jekyll build --future 
+      - name: Download Site Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: _site/    
     
       - name: git-ftp-deploy
         uses: stackcci/git-ftp-deploy@1.0.0
