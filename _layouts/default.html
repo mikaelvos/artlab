@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>{{ page.title }}</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    {% feed_meta %}
+    {% seo %}
+</head>
+
+<body id="top">
+    {% include topbutton.html %}
+    <div class="container">
+        {% include header.html %}
+        <div class="content">
+            {{ content }}
+            <footer>
+                {% include footer.md %}
+            </footer>
+        </div>
+
+    </div>
+</body>
+
+</html>

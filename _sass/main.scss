@@ -1,0 +1,117 @@
+@use 'sass:math';
+
+$color-background: oklch(91.7% 0.08 205.041);
+$color-accent: oklch(92.444% 0.12025 95.855);
+$color-accent-lighter: oklch(96.228% 0.06056 95.143);
+$color-primary: oklch(49.107% 0.24121 264.248);
+$color-primary-diminished: oklch(49.107% 0.24121 264.248 / 0.664);
+$color-primary-hover: oklch(42.4% 0.199 265.638);
+$color-secondary: oklch(63.7% 0.237 25.331);
+$color-secondary-hover: oklch(51.127% 0.17686 23.828);
+
+
+
+body {
+    font-family: "Comic Sans MS";
+    background-color: $color-background;
+
+    .container {
+        margin: auto;
+        width: math.div(100%, 5) * 4;
+
+        header {
+            .hero {
+
+                img {
+                    width: 100%;
+                }
+            }
+
+            nav {
+                display: grid;
+                grid-template-columns: auto auto auto auto auto;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                gap: 10px;
+
+                a {
+                    &:hover {
+                        background-color: $color-primary-hover;
+                    }
+
+                    color: white;
+                    background-color: $color-primary-diminished;
+                    text-decoration: none;
+                    font-weight: bolder;
+                    padding: 6px;
+                    border-radius: 6px;
+                }
+
+                .current {
+                    background-color: $color-primary;
+                }
+            }
+        }
+
+        footer {
+            color: rgba(0, 0, 0, 0.726);
+            font-size: small;
+            text-align: center;
+        }
+
+        .content {
+            background-color: $color-accent;
+            border: 2px, dashed, $color-secondary;
+            border-radius: 6px;
+            padding: math.div(2%, 5) * 4;
+
+
+
+
+        }
+    }
+
+    ul.styled-list {
+        li {
+            list-style-type: none;
+            background-color: $color-accent-lighter;
+            border: 2px, solid, $color-secondary;
+            border-radius: 6px;
+            margin-left: -15px;
+            margin-top: 10px;
+            padding: 5px;
+        }
+        a {
+            text-decoration: none;
+            color: black;
+            
+        }
+    }
+
+
+}
+
+.topbutton {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    margin: 6px;
+
+    div {
+        &:hover {
+            background-color: $color-primary-hover;
+        }
+
+        color: white;
+        background-color: $color-primary-diminished;
+        text-decoration: none;
+        padding: 6px;
+        border-radius: 6px;
+
+        i {
+            color: white;
+            text-align: center;
+            font-size: x-large;
+        }
+    }
+}

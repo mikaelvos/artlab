@@ -1,0 +1,57 @@
+name: Jekyll site CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+
+    - name: Setup Ruby Pkgs
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: 4.0.10
+        bundler-cache: true
+
+    - name: Build Jekyll 
+      run: bundle exec jekyll build --future
+
+    - name: Create Sync State File
+      run: touch _site/.ftp-deploy-sync-state.json
+
+    - name: Upload Site Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: github-pages
+        path: _site/
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+    steps:
+      - name: Download Site Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: site-output/
+    
+      - name: FTPS Upload Action
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: site-output/
+          server-dir: ./
+          port: 21
