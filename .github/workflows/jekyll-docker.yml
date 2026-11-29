@@ -54,4 +54,5 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: site-output/
           server-dir: /
-          port: 21
+          protocol: sftp
+          port: 22
