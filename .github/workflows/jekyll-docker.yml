@@ -44,7 +44,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: github-pages
-          path: ./
+          path: site-output/
     
       - name: FTPS Upload Action
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -52,5 +52,6 @@ jobs:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ./
+          local-dir: site-output/
+          server-dir: /
           port: 21
