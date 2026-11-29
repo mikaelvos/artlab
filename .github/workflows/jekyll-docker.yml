@@ -32,7 +32,7 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: github-pages
-        path: ./
+        path: _site/
 
   deploy:
     needs: build
@@ -51,4 +51,5 @@ jobs:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ./
           port: 21
