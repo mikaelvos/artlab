@@ -53,4 +53,4 @@ jobs:
           username: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: _site/
-          protocol: ftps 
+          protocol: sftp
