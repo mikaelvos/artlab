@@ -22,23 +22,21 @@ jobs:
         ruby-version: 4.0.10
         bundler-cache: true
 
-    # - name: Setup Node.js
-    #   uses: actions/setup-node@v4
-    #   with: 
-    #     cache: npm
-    #     cache-dependency-path: package-lock.json
-
-    # - name: Install dependencies
-    #   run: npm ci
-
     - name: Build Jekyll 
       run: bundle exec jekyll build --future
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
 
     steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Download Build Artifact / Re-build or use site
+        run: bundle exec jekyll build --future 
+    
       - name: git-ftp-deploy
         uses: stackcci/git-ftp-deploy@1.0.0
         with:
