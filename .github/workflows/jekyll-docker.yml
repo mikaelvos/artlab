@@ -21,7 +21,6 @@ jobs:
       with:
     # Used by ruby/setup-ruby.  Ruby version.
         ruby-version: 4.0.10
-        rubygems: jekyll
 
     - name: Setup Node.js
       uses: actions/setup-node@v4
