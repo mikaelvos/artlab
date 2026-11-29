@@ -20,8 +20,7 @@ jobs:
       uses: ruby/setup-ruby-pkgs@v1.33.5
       with:
     # Used by ruby/setup-ruby.  Ruby version.
-        ruby-version: # optional, default is default
-    # Used by ruby/setup-ruby.  The version of Bundler to install.
+        ruby-version: 4.0.10
 
         bundler: # optional, default is default
     # Used by ruby/setup-ruby.  Run 'bundle install', and cache the result automatically.
@@ -29,9 +28,7 @@ jobs:
         bundler-cache: # optional, default is false
     # Used by ruby/setup-ruby.  Runs `gem update --system`.
 
-        rubygems: # optional, default is default
-    # Used by ruby/setup-ruby.  The working directory to use for resolving paths for
-           jekyll,
+        rubygems: jekyll
 
         working-directory: # optional, default is .
     # Used by ruby/setup-ruby.  Arbitrary string that will be added to the cache key
