@@ -43,11 +43,11 @@ jobs:
           name: github-pages
           path: _site/    
     
-      - name: git-ftp-deploy
-        uses: dennisameling/ftp-upload-action@v2
+      - name: FTPS Upload Action
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_HOST }}
           username: ${{ secrets.FTP_USER }}
-          password: ${{ secrets.FTP_USER }}
-          local_dir: _site/
-          server_dir: ./
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: _site/
+          protocol: ftps 
