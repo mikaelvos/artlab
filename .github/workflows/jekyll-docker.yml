@@ -14,6 +14,32 @@ jobs:
     - name: Checkout Repository
       uses: actions/checkout@v4
 
+    - name: Setup Ruby Pkgs
+  # You may pin to the exact commit or the version.
+  # uses: ruby/setup-ruby-pkgs@2233d39c1315c667a2970436418b520a6300124e
+      uses: ruby/setup-ruby-pkgs@v1.33.5
+      with:
+    # Used by ruby/setup-ruby.  Ruby version.
+        ruby-version: # optional, default is default
+    # Used by ruby/setup-ruby.  The version of Bundler to install.
+
+        bundler: # optional, default is default
+    # Used by ruby/setup-ruby.  Run 'bundle install', and cache the result automatically.
+
+        bundler-cache: # optional, default is false
+    # Used by ruby/setup-ruby.  Runs `gem update --system`.
+
+        rubygems: # optional, default is default
+    # Used by ruby/setup-ruby.  The working directory to use for resolving paths for
+           jekyll,
+
+        working-directory: # optional, default is .
+    # Used by ruby/setup-ruby.  Arbitrary string that will be added to the cache key
+
+        cache-version: # optional, default is 0
+    # Ubuntu - install packages
+        apt-get: # optional, default is 
+
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with: 
