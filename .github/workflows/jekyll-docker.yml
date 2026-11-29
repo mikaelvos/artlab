@@ -49,5 +49,5 @@ jobs:
           url: ${{ secrets.FTP_HOST }}
           user: ${{ secrets.FTP_USER }}
           password: ${{ secrets.FTP_USER }}
-          syncroot: _site
-          options: --auto-init
+          local_dir: _site/
+          server_dir: ./
