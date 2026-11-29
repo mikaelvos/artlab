@@ -44,7 +44,7 @@ jobs:
           path: _site/    
     
       - name: git-ftp-deploy
-        uses: stackcci/git-ftp-deploy@1.0.0
+        uses: dennisameling/ftp-upload-action@v2
         with:
           url: ${{ secrets.FTP_HOST }}
           user: ${{ secrets.FTP_USER }}
