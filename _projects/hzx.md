@@ -1,6 +1,6 @@
 ---
 short_name: hzx
-name: HZ Explore
+name: Artlab | HZ Explore
 excerpt: Artlab (HZX0004) is a HZ Explore course with a focus on personal development through means of creating art.
 ---
 This is a small extracurricular worth 1.25 EC'S.  
