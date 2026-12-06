@@ -1,3 +1,6 @@
+url: "https://artlab.mikaelvos.nl"
+baseurl: ""
+
 collections:
   projects:
     output: true
