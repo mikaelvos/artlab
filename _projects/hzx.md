@@ -5,7 +5,7 @@ excerpt: Artlab (HZX0004) is a HZ Explore course with a focus on personal develo
 ---
 This is a small extracurricular worth 1.25 EC'S.  
 
-Every workshop requires me to write a report to reflect on my artistic experience(s) and compile findings, results and images in a portfolio.
+Every workshop requires me to write a report to reflect on my artistic experience(s) and compile findings, results and images in a portfolio. The posts related to this project is that portfolio. I hope you enjoy reading it.
 
 ## Learning Outcomes
 
@@ -21,9 +21,9 @@ This means to follow through even when hit with hardship. It is about the proces
 
 ## Activities
 
-During this extraccurricular there is a handful of planned activities.
+During this extraccurricular there is a handful of planned activities. A couple with artists, who will be guiding us how to run through their process of creation to give us some new insights. 
 
-| Activity | Artist |  
+| Activity | Assigned person |  
 | --- | --- |  
 | Kickoff | Assigned Lecturers |
 | Graffiti | Bart van Kervinck |
@@ -32,5 +32,8 @@ During this extraccurricular there is a handful of planned activities.
 | Guided Tour | HZ Faculty |
 | Reflection Sessions | Assigned Lecturers |
 
+## Assessment
 
-This project is that portfolio. I hope you enjoy reading it.
+The portfolio will be assessed on January 12th. We are allowed to hand in our portfolio in any format. Hence, my portfolio has become a website :^)  
+
+Regardless of how this website may change over time, it was initially built to host this specific portfolio.
