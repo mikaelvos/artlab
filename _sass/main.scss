@@ -65,7 +65,17 @@ body {
             border-radius: 6px;
             padding: math.div(2%, 5) * 4;
 
+            table {
+                border-collapse: collapse;
 
+                th, td {
+                    background-color: $color-accent-lighter;
+                    border: 3px solid $color-secondary;
+                    padding-left: 10px;
+                    padding-right: 10px;
+                }
+
+            }
 
 
         }

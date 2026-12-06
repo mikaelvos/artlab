@@ -1,23 +1,24 @@
 collections:
   projects:
     output: true
-  
-include: 
-  - _pages
+  pages:
+    output: true
+    permalink: /:path/
 
 defaults:
   - scope:
-      path: ""
+      path: "_projects"
       type: "projects"
     values:
       layout: "project"
   - scope:
-      path: ""
+      path: "_posts"
       type: "posts"
     values:
       layout: "post"
   - scope:
-      path: ""
+      path: "_pages"
+      type: "pages"
     values:
       layout: "default"
 

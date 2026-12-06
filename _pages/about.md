@@ -1,5 +1,7 @@
 ---
-Title: About
+layout: default
+title: About
+permalink: /about/
 ---
 # About
 
@@ -7,7 +9,7 @@ This is my (digitalized) art portfolio. Specifically created to span only the mo
 
 ## Who Am I?
 
-![Mika]({{"/assets/images/mikaBanner.jpeg" | absolute_url }}){: width="100%"}
+![Mika]({{"/assets/images/persBanner.jpeg" | absolute_url }}){: width="100%"}
 
 My name is Mika. I've been furthering my art development since about 2014 and have since grown and created across a handful of mediums.
 

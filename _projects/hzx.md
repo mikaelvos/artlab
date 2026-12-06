@@ -3,8 +3,34 @@ short_name: hzx
 name: HZ Explore
 excerpt: Artlab (HZX0004) is a HZ Explore course with a focus on personal development through means of creating art.
 ---
+This is a small extracurricular worth 1.25 EC'S.  
+
 Every workshop requires me to write a report to reflect on my artistic experience(s) and compile findings, results and images in a portfolio.
 
-[[TODO: add LO details]]
+## Learning Outcomes
+
+At the end of this course I should be able to show improvement in these two fields;
+
+### 1. Openness & Curiousity
+
+Be open to new experiences and ask questions to further explore what you learn.
+
+### 2. Perseverence
+
+This means to follow through even when hit with hardship. It is about the process of handling challenges and having enough determination and patience to beat your challenges.
+
+## Activities
+
+During this extraccurricular there is a handful of planned activities.
+
+| Activity | Artist |  
+| --- | --- |  
+| Kickoff | Assigned Lecturers |
+| Graffiti | Bart van Kervinck |
+| Drawing | Stefan de Vries |
+| Painting | Stefan de Vries |
+| Guided Tour | HZ Faculty |
+| Reflection Sessions | Assigned Lecturers |
+
 
 This project is that portfolio. I hope you enjoy reading it.
