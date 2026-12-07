@@ -12,7 +12,12 @@ $color-secondary-hover: oklch(51.127% 0.17686 23.828);
 
 
 body {
-    font-family: "Comic Sans MS";
+        /*
+    Source - https://stackoverflow.com/a/35511589
+    Posted by cnst
+    Retrieved 2026-12-07, License - CC BY-SA 3.0
+    */
+    font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', sans-serif;
     background-color: $color-background;
 
     .container {
