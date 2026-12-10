@@ -12,8 +12,7 @@ images in a portfolio. The posts related to this project is that portfolio. I ho
 ## Learning Outcomes
 
 At the end of this course I should be able to show improvement in these two fields;
-My personal learning outcomes for this course can be read over on [this page reporting the kickoff]({{ "
-/2026/10/01/kickoff" | relative_url}})
+My personal learning outcomes for this course can be read over on [this page reporting the kickoff]({{ "/2026/10/01/kickoff" | relative_url}})
 
 ### 1. Openness & Curiousity
 
