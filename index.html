@@ -11,12 +11,7 @@ layout: default
 
 <ul class="styled-list">
     {% for post in site.posts %}
-    <a href="{{ post.url }}">
-        <li>
-            <h3>{{ post.title }}</h3>
-            {{ post.excerpt }}
-        </li>
-        </a>
+        {% include listOfPosts.html %}
     {% endfor %}
 </ul>
 </section>
