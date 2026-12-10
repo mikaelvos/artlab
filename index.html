@@ -14,9 +14,10 @@ layout: default
     <a href="{{ post.url }}">
         <li>
             <h3>{{ post.title }}</h3>
-            {{ post.excerpt }}
+            <p>{{ post.excerpt }}</p>
+            <img src="{{ post.cover | relative_url }}" alt="Cover Image" style="width:100%;">
         </li>
-        </a>
+    </a>
     {% endfor %}
 </ul>
 </section>
